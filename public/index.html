@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e7f5ef">
+    <title>Health GPT · Everyday health learning</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand-mark" aria-hidden="true">✳</div>
+        <div>
+          <p class="eyebrow">A learning project</p>
+          <h1>Health GPT</h1>
+        </div>
+        <button id="clear-button" class="quiet-button" type="button">Clear chat</button>
+      </header>
+
+      <section class="welcome card" aria-labelledby="welcome-title">
+        <p class="eyebrow">General health information</p>
+        <h2 id="welcome-title">Small questions are welcome.</h2>
+        <p>Ask about everyday wellness, like sleep, hydration, or handwashing.</p>
+        <div class="notice" role="note">
+          <strong>Keep it private:</strong> Don't enter your name, contact details, symptoms about yourself, or other personal health information. This is not for diagnosis or emergencies. For a personal concern, talk with a trusted adult or health professional.
+        </div>
+      </section>
+
+      <section class="chat card" aria-label="Chat with Health GPT">
+        <div id="messages" class="messages" aria-live="polite">
+          <article class="message assistant">
+            <span class="avatar" aria-hidden="true">✳</span>
+            <p>Hi! I can share general wellness information. What would you like to learn?</p>
+          </article>
+        </div>
+        <form id="chat-form" class="composer">
+          <label class="sr-only" for="message-input">Your general health question</label>
+          <textarea id="message-input" rows="2" maxlength="600" placeholder="Ask a general wellness question…" required></textarea>
+          <button id="send-button" type="submit">Send</button>
+        </form>
+        <p id="status" class="status" aria-live="polite">Replies may be wrong. This project is not a clinician.</p>
+      </section>
+
+      <footer>Built for learning · No chat history is saved by this page</footer>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
